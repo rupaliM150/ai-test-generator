@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>AI Test Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>AI Test Generator</h1>
+    <select id="testType">
+
+  <option value="playwright">
+    Playwright Script
+  </option>
+
+  <option value="manual">
+    Manual Test Cases
+  </option>
+
+  <option value="bug">
+    Bug Scenarios
+  </option>
+
+  <option value="api">
+    API Test Cases
+  </option>
+
+</select>
+    <textarea
+      id="requirement"
+      placeholder="Enter testing requirement">
+    </textarea>
+
+    <button onclick="generateTest()">
+      Generate Test
+    </button>
+
+    <button onclick="copyOutput()">
+  Copy Output
+</button>
+
+<pre id="output"></pre>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
